@@ -3,7 +3,7 @@
 Tracks AI API usage (model, tokens, latency, status, cost estimate) and exposes simple metrics. Supports OpenAI (or a stub for local testing). Data stored in PostgreSQL.
 
 ### Run with Docker
-1) Set environment in `.env` (do not commit secrets):
+1) Set environment in `.env` (not uploaded to github for security reason):
 ```
 AI_PROVIDER=openai        # or stub
 OPENAI_API_KEY=YOUR_KEY   # required if AI_PROVIDER=openai
@@ -44,3 +44,4 @@ curl.exe http://localhost:8000/metrics/summary
 pip install -r requirements.txt
 uvicorn app.main:app --host 0.0.0.0 --port 8000
 ```
+
